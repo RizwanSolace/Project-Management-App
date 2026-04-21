@@ -1,0 +1,364 @@
+.app-shell {
+  min-height: 100vh;
+  color: #17202a;
+  background:
+    radial-gradient(circle at top left, rgba(45, 172, 164, 0.18), transparent 34rem),
+    linear-gradient(135deg, #f7f9fb 0%, #eef3f7 52%, #f7fbf7 100%);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.app-shell--dark {
+  color: #f7fbfb;
+  background:
+    radial-gradient(circle at top left, rgba(231, 111, 81, 0.18), transparent 32rem),
+    linear-gradient(135deg, #151a1f 0%, #202824 52%, #161d22 100%);
+}
+
+.app-navbar {
+  padding: 0.85rem clamp(1rem, 4vw, 3rem);
+  background: rgba(255, 255, 255, 0.82);
+  border-bottom: 1px solid rgba(23, 32, 42, 0.08);
+  box-shadow: 0 10px 30px rgba(23, 32, 42, 0.06);
+  backdrop-filter: blur(16px);
+}
+
+.app-navbar--dark {
+  background: rgba(21, 26, 31, 0.86);
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.app-navbar .navbar-brand {
+  color: inherit;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.app-navbar .nav-link,
+.app-navbar .theme-switch {
+  color: inherit;
+  opacity: 0.82;
+}
+
+.app-navbar .nav-link:hover,
+.app-navbar .navbar-brand:hover {
+  color: #21867f;
+  opacity: 1;
+}
+
+.app-navbar--dark .nav-link:hover,
+.app-navbar--dark .navbar-brand:hover {
+  color: #ffd166;
+}
+
+.app-navbar .navbar-toggler {
+  border-color: rgba(33, 134, 127, 0.35);
+  border-radius: 8px;
+}
+
+.app-navbar--dark .navbar-toggler {
+  filter: invert(1);
+}
+
+.theme-switch {
+  margin-top: 0.5rem;
+}
+
+.professor-page {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 3rem) 0 4rem;
+}
+
+.professor-hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: center;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid rgba(23, 32, 42, 0.08);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 24px 70px rgba(23, 32, 42, 0.1);
+}
+
+.app-shell--dark .professor-hero,
+.app-shell--dark .student-card {
+  border-color: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.22);
+}
+
+.professor-avatar,
+.student-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  color: #ffffff;
+  font-weight: 800;
+  background: linear-gradient(135deg, #21867f, #e76f51);
+  box-shadow: 0 14px 24px rgba(33, 134, 127, 0.2);
+}
+
+.professor-avatar {
+  width: clamp(4.5rem, 11vw, 7rem);
+  aspect-ratio: 1;
+  border-radius: 8px;
+  font-size: clamp(1.35rem, 4vw, 2.2rem);
+}
+
+.professor-intro h1,
+.section-heading h2,
+.student-card h3 {
+  margin: 0;
+  letter-spacing: 0;
+}
+
+.professor-intro h1 {
+  max-width: 12ch;
+  font-size: clamp(2rem, 6vw, 4rem);
+  line-height: 1;
+}
+
+.eyebrow {
+  margin: 0 0 0.45rem;
+  color: #21867f;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.app-shell--dark .eyebrow {
+  color: #ffd166;
+}
+
+.subject {
+  margin: 0.75rem 0 0;
+  color: #51606f;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+}
+
+.app-shell--dark .subject,
+.app-shell--dark .student-card__top p,
+.app-shell--dark .empty-state {
+  color: #cdd8d4;
+}
+
+.stats-panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(5.5rem, 1fr));
+  gap: 0.75rem;
+}
+
+.stats-panel div {
+  min-width: 0;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: inset 0 0 0 1px rgba(23, 32, 42, 0.06);
+  text-align: center;
+}
+
+.app-shell--dark .stats-panel div {
+  background: rgba(0, 0, 0, 0.18);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+}
+
+.stats-panel span {
+  display: block;
+  color: #e76f51;
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.stats-panel p {
+  margin: 0.35rem 0 0;
+  color: #51606f;
+  font-size: 0.86rem;
+}
+
+.app-shell--dark .stats-panel p {
+  color: #d6dedb;
+}
+
+.students-section {
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-heading h2 {
+  font-size: clamp(1.45rem, 4vw, 2.2rem);
+}
+
+.section-heading form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.section-heading input {
+  padding: 0.5rem;
+  border: 1px solid rgba(23, 32, 42, 0.2);
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.app-shell--dark .section-heading input {
+  background: rgba(255, 255, 255, 0.1);
+  color: #f7fbfb;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.section-heading button {
+  padding: 0.5rem 1rem;
+  background: #21867f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 180ms ease;
+}
+
+.section-heading button:hover {
+  background: #1a6b63;
+}
+
+.app-shell--dark .section-heading button {
+  background: #ffd166;
+  color: #17202a;
+}
+
+.app-shell--dark .section-heading button:hover {
+  background: #e6bb5a;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.student-card {
+  min-width: 0;
+  padding: 1.2rem;
+  border: 1px solid rgba(23, 32, 42, 0.08);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 16px 45px rgba(23, 32, 42, 0.08);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 54px rgba(23, 32, 42, 0.12);
+}
+
+.student-card__top {
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+.student-avatar {
+  width: 3.2rem;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.student-card h3 {
+  overflow-wrap: anywhere;
+  font-size: 1.25rem;
+}
+
+.student-card__top p {
+  margin: 0.25rem 0 0;
+  color: #63717d;
+  font-size: 0.92rem;
+}
+
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0;
+  margin: 1.15rem 0 0;
+  list-style: none;
+}
+
+.course-list li {
+  max-width: 100%;
+  padding: 0.48rem 0.7rem;
+  border-radius: 8px;
+  color: #163a37;
+  background: rgba(45, 172, 164, 0.16);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.app-shell--dark .course-list li {
+  color: #ecfffb;
+  background: rgba(45, 172, 164, 0.25);
+}
+
+.empty-state {
+  margin: 1.15rem 0 0;
+  padding: 0.85rem;
+  border: 1px dashed rgba(231, 111, 81, 0.45);
+  border-radius: 8px;
+  color: #63717d;
+  background: rgba(231, 111, 81, 0.08);
+}
+
+
+
+
+@media (max-width: 860px) {
+  .professor-hero {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  
+
+  .student-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .professor-page {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .professor-hero,
+  .student-card {
+    padding: 1rem;
+  }
+
+  .professor-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .professor-avatar {
+    width: 68px;
+  }
+
+  .stats-panel,
+  .student-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    display: block;
+  }
+}
