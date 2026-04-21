@@ -1,11 +1,11 @@
-export default function Tailwind(children){
+export default function Tailwind(){
    return(
     <>
     <div className="flex justify-between items-center bg-gray-800 text-white p-4">
   <h1 className="text-lg font-bold">Logo</h1>
   <div className="space-x-4">
-    <a href="#">Home</a>
-    <a href="#">About</a>
+    <a href="/home">Home</a>
+    <a href="/about">About</a>
   </div>
 </div>
     <div className="max-w-sm p-6 bg-white rounded-xl shadow-md">

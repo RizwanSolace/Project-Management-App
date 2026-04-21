@@ -1,6 +1,5 @@
 import Noprojects from '../assets/Noprojects.png';
 import Button from './Button';
-import {useState} from 'react'
 export default function NoProjectSelected({onStartAddProject}){
    
     return(
